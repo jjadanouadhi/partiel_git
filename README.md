@@ -1,7 +1,10 @@
 # Projet TP Git
 
-**Nom du projet : Projet Git - Groupe 10**
+**Nom du projet : groupe 10
 
-Bienvenue dans ce petit TP Git.
+ùLJ<SDJVB%µLVLBV%SµBVS%LJBQ<v>>.
 
-Vous modifierez plusieurs fichiers simples via différents tickets.
+%JQDBVMCvùuvùkdujqjubùljb vùlRJB D.
+
+
+ùojqdbeùoub%OZBEF%OU    2FV%OEFUVB  ÖU32VF%Ü
