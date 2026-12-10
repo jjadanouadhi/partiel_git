@@ -1,7 +1,10 @@
 # Projet TP Git
 
-**Nom du projet : À REMPLACER PAR LE GROUPE**
+**Nom du projet : groupe 10
 
-Bienvenue dans ce petit TP Git.
+ùLJ<SDJVB%µLVLBV%SµBVS%LJBQ<v>>.
 
-Vous modifierez plusieurs fichiers simples via différents tickets.
+%JQDBVMCvùuvùkdujqjubùljb vùlRJB D.
+
+
+ùojqdbeùoub%OZBEF%OU    2FV%OEFUVB  ÖU32VF%Ü
